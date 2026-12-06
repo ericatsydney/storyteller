@@ -1,0 +1,271 @@
+{
+  "title": "什么是第一性原理",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "+0%",
+  "style": "扁平编辑插画，深海军蓝背景，暖橙色和米白色点缀，简洁的几何造型，细微的纸张纹理，整组插画风格统一。",
+  "scenes": [
+    {
+      "visual": {
+        "type": "image",
+        "prompt": "一个小小的人站在巨大的火箭脚下，仰头望着它，人物只有背影，火箭高耸入云，显得遥不可及。"
+      },
+      "lines": [
+        {"text": "买不起火箭，怎么办？"},
+        {"text": "马斯克的答案是：自己造。"},
+        {"text": "他靠的是一种\n两千多年前的思考方法："},
+        {"text": "第一性原理。"}
+      ],
+      "sources": [
+        "clear"
+      ]
+    },
+    {
+      "visual": {
+        "type": "image",
+        "prompt": "古希腊石柱之间的亚里士多德大理石半身像，一束暖橙色的光照在雕像前一块最底层的基石上。"
+      },
+      "lines": [
+        {"text": "两千多年前，亚里士多德就说过："},
+        {"text": "要真正认识一个事物，"},
+        {"text": "就要找到它最根本的起点。"}
+      ],
+      "sources": [
+        "aristotle"
+      ]
+    },
+    {
+      "visual": {
+        "type": "compare",
+        "left": {
+          "title": "类比思考",
+          "items": [
+            "别人怎么做？",
+            "我照着改一点"
+          ]
+        },
+        "right": {
+          "title": "第一性原理",
+          "items": [
+            "拆到最基本的事实",
+            "从事实重新推导"
+          ]
+        }
+      },
+      "lines": [
+        {"text": "我们平时思考，大多靠类比：", "show": 1},
+        {"text": "别人怎么做，我就照着改一点。", "show": 1},
+        {"text": "第一性原理正好相反：", "show": 2},
+        {"text": "先拆到最基本的事实，再从头推导。", "show": 2}
+      ],
+      "sources": [
+        "clear",
+        "fs"
+      ]
+    },
+    {
+      "visual": {
+        "type": "image",
+        "prompt": "夜空下的火箭发射台，远处是一颗橙红色的火星，火箭旁边堆着高高的金币，几乎和火箭一样高。"
+      },
+      "lines": [
+        {"text": "马斯克找人发射火箭，"},
+        {"text": "报价最高6500万美元。"},
+        {"text": "他却问：火箭是用什么做的？"}
+      ],
+      "sources": [
+        "clear"
+      ]
+    },
+    {
+      "visual": {
+        "type": "breakdown",
+        "title": "火箭",
+        "items": [
+          "铝合金",
+          "钛",
+          "铜",
+          "碳纤维"
+        ]
+      },
+      "lines": [
+        {"text": "铝合金、钛、铜和碳纤维。", "show": 4}
+      ],
+      "sources": [
+        "clear",
+        "fs"
+      ]
+    },
+    {
+      "visual": {
+        "type": "keyword",
+        "title": "约 2%",
+        "subtitle": "材料成本占火箭售价的比例"
+      },
+      "lines": [
+        {"text": "材料成本只占售价的2%左右。"}
+      ],
+      "sources": [
+        "clear",
+        "fs"
+      ]
+    },
+    {
+      "visual": {
+        "type": "image",
+        "prompt": "明亮的火箭工厂内部，工人们正在组装火箭的一段箭体，周围是机械臂和整齐的零件，人物都很小，看不清脸。"
+      },
+      "lines": [
+        {"text": "剩下的制造、人工和利润，\n都可以改变。"},
+        {"text": "于是，他创办SpaceX，自己造。"}
+      ],
+      "sources": [
+        "clear"
+      ]
+    },
+    {
+      "visual": {
+        "type": "keyword",
+        "title": "事实 ≠ 习惯",
+        "subtitle": "分清这两件事，才看得到新办法"
+      },
+      "lines": [
+        {"text": "它有效，是因为帮你分清两件事：", "show": 0},
+        {"text": "什么是事实，什么只是习惯。", "show": 1}
+      ]
+    },
+    {
+      "visual": {
+        "type": "image",
+        "prompt": "一口铁锅架在旺火上，菜块在空中翻飞，锅边窜起橙色火光和缕缕烟气，画面里没有人脸。"
+      },
+      "lines": [
+        {"text": "生活里怎么用？就拿炒菜来说。"},
+        {"text": "饭店的菜有锅气，家里却炒不出来。"},
+        {"text": "多数人会想：是不是少了什么秘方？"},
+        {"text": "那就拆开看：锅气是怎么来的？"}
+      ],
+      "sources": [
+        "michelin"
+      ]
+    },
+    {
+      "visual": {
+        "type": "keyword",
+        "title": "美拉德反应",
+        "subtitle": "氨基酸 + 糖 + 高温 = 焦香"
+      },
+      "lines": [
+        {"text": "除了热油的烟香，\n很关键的是美拉德反应：", "show": 0},
+        {"text": "食材里的氨基酸和糖，\n遇上高温，就会变得焦香。", "show": 1}
+      ],
+      "sources": [
+        "michelin",
+        "modernist"
+      ]
+    },
+    {
+      "visual": {
+        "type": "compare",
+        "left": {
+          "title": "有水汽",
+          "items": [
+            "约 100 度",
+            "像在煮菜"
+          ]
+        },
+        "right": {
+          "title": "没水汽",
+          "items": [
+            "140 度以上",
+            "炒出焦香"
+          ]
+        }
+      },
+      "lines": [
+        {"text": "可是，只要食材表面还有水，", "show": 1},
+        {"text": "温度就卡在100度左右。", "show": 1},
+        {"text": "而这个反应，\n要到140度左右才明显。", "show": 2},
+        {"text": "想要焦香，先得把水赶走。", "show": 2},
+        {"text": "所以关键不是特殊香料，\n而是没有水汽。", "show": 2}
+      ],
+      "sources": [
+        "modernist",
+        "maillard"
+      ]
+    },
+    {
+      "visual": {
+        "type": "steps",
+        "title": "炒出锅气",
+        "items": [
+          "食材擦干",
+          "锅要烧热",
+          "分批下锅"
+        ]
+      },
+      "lines": [
+        {"text": "做法也就清楚了：", "show": 0},
+        {"text": "食材擦干，锅要烧热，", "show": 2},
+        {"text": "一次别放太多，免得变成煮菜。", "show": 3}
+      ],
+      "sources": [
+        "michelin",
+        "modernist"
+      ]
+    },
+    {
+      "visual": {
+        "type": "image",
+        "prompt": "一个人的背影坐在桌前，桌上是散开的积木，他正用最基本的几块积木搭出一座全新的桥，桥通向远处的光。"
+      },
+      "lines": [
+        {"text": "下次遇到难题，先别急着找秘方，"},
+        {"text": "问自己一句："},
+        {"text": "它最根本的原理是什么？"}
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "aristotle",
+      "claim": "亚里士多德《物理学》第一卷第一章：掌握了第一原理和最简单的元素，才算认识一个事物（已核对英译原文）",
+      "url": "https://classics.mit.edu/Aristotle/physics.1.i.html"
+    },
+    {
+      "id": "clear",
+      "claim": "最高 6500 万美元的发射报价、火箭材料清单和约 2% 的比例（转引自 2012 年 Wired 采访，采访原文未能打开核对）",
+      "url": "https://jamesclear.com/first-principles"
+    },
+    {
+      "id": "fs",
+      "claim": "同一段马斯克引言，以及他对“类比”和“第一性原理”的区分",
+      "url": "https://fs.blog/first-principles/"
+    },
+    {
+      "id": "michelin",
+      "claim": "锅气来自焦糖化、美拉德反应和热油的烟香；高温会带走水分，一次放太多会变成蒸煮",
+      "url": "https://guide.michelin.com/sg/en/article/dining-out/what-is-wok-hei-sg"
+    },
+    {
+      "id": "modernist",
+      "claim": "食材很湿时，温度不会超过水的沸点；下锅前擦干表面有助于美拉德反应",
+      "url": "https://modernistcuisine.com/mc/the-maillard-reaction/"
+    },
+    {
+      "id": "maillard",
+      "claim": "美拉德反应通常在约 140–165 度时快速进行（二手资料：维基百科，已打开核对）",
+      "url": "https://en.wikipedia.org/wiki/Maillard_reaction"
+    }
+  ],
+  "post": {
+    "title": "马斯克的思考方法，普通人怎么用？",
+    "caption": "火箭为什么这么贵？多数人接受了这个价格，马斯克却去算材料成本，发现只占售价的 2% 左右。\n\n这就是第一性原理：先拆到最基本的事实，再从头推导。\n\n你有没有哪件事，是因为“一直都是这样”才这样做的？评论区聊聊。",
+    "hashtags": [
+      "#第一性原理",
+      "#思维方式",
+      "#马斯克",
+      "#个人成长",
+      "#知识科普"
+    ]
+  }
+}

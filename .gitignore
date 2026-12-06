@@ -1,0 +1,7 @@
+.env*
+__pycache__/
+videos/*/assets/
+videos/*/*.mp4
+videos/*/*.part
+videos/*/cover.png
+videos/*/script.md
