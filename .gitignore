@@ -1,5 +1,4 @@
 .env*
 __pycache__/
-# In a video folder only the script is kept; briefs, posts, audio, pictures and videos are not.
-videos/*/*
-!videos/*/script.json
+# Video folders (scripts, briefs, audio, pictures, videos) stay on this computer only.
+videos/
