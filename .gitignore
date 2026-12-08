@@ -1,7 +1,5 @@
 .env*
 __pycache__/
-videos/*/assets/
-videos/*/*.mp4
-videos/*/*.part
-videos/*/cover.png
-videos/*/script.md
+# In a video folder only the script is kept; briefs, posts, audio, pictures and videos are not.
+videos/*/*
+!videos/*/script.json
